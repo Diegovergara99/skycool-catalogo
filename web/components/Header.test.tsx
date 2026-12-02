@@ -14,6 +14,11 @@ function renderHeaderConCarrito() {
 }
 
 describe("Header", () => {
+  it("muestra el logo con texto alternativo", () => {
+    renderHeaderConCarrito();
+    expect(screen.getByAltText("SkyCool")).toBeInTheDocument();
+  });
+
   it("muestra los links de navegación principales", () => {
     renderHeaderConCarrito();
     expect(screen.getByText("Catálogo")).toBeInTheDocument();
