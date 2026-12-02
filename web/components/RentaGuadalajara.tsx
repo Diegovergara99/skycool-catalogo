@@ -9,13 +9,13 @@ export default function RentaGuadalajara() {
   const linkWhatsapp = construirLinkWhatsappMensaje(WHATSAPP_NUMERO, MENSAJE);
 
   return (
-    <section className="bg-slate-50 py-16">
+    <section className="bg-[var(--color-cream-deep)] py-16">
       <div className="mx-auto max-w-3xl px-4 text-center">
         <SectionEyebrow>Cobertura local</SectionEyebrow>
-        <h2 className="mt-3 font-heading text-3xl font-bold text-[var(--color-navy)]">
+        <h2 className="mt-3 font-heading text-3xl font-medium text-[var(--color-navy)]">
           Renta de ventiladores en Guadalajara
         </h2>
-        <p className="mt-4 text-slate-600">
+        <p className="mt-4 text-[var(--color-ink-soft)]">
           ¿Tienes una boda, un evento o una bodega con calor en Guadalajara? Rentamos
           ventiladores industriales de piso, giratorios y enfriadores evaporativos para eventos
           en Guadalajara, Zapopan, Tonalá, Tlaquepaque y El Salto. Te los dejamos instalados

@@ -29,23 +29,13 @@ const PASOS = [
 
 export default function ComoFunciona() {
   return (
-    <section
-      id="como-funciona"
-      className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black py-16"
-    >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-24 top-0 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <section id="como-funciona" className="bg-[var(--color-cream)] py-16">
       <div className="relative mx-auto max-w-6xl px-4">
-        <SectionEyebrow variant="dark">Proceso</SectionEyebrow>
-        <h2 className="mt-3 font-heading text-3xl font-bold text-white">¿Cómo funciona?</h2>
-        <p className="mt-2 text-slate-300">
+        <SectionEyebrow>Proceso</SectionEyebrow>
+        <h2 className="mt-3 font-heading text-3xl font-medium text-[var(--color-navy)]">
+          ¿Cómo funciona?
+        </h2>
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           De cotizar a tener el equipo funcionando, en cuatro pasos.
         </p>
 
@@ -53,13 +43,15 @@ export default function ComoFunciona() {
           {PASOS.map((paso) => (
             <li
               key={paso.numero}
-              className="rounded-xl border border-white/10 bg-white/5 p-5 backdrop-blur transition hover:-translate-y-1 hover:bg-white/10"
+              className="rounded-xl border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5 transition hover:-translate-y-1"
             >
-              <span className="font-heading text-3xl font-bold text-[var(--color-teal)]">
+              <span className="font-heading text-3xl font-medium italic text-[var(--color-navy)]">
                 {paso.numero}
               </span>
-              <h3 className="mt-2 font-heading text-lg font-semibold text-white">{paso.titulo}</h3>
-              <p className="mt-1 text-sm text-slate-300">{paso.texto}</p>
+              <h3 className="mt-2 font-heading text-lg font-medium text-[var(--color-navy)]">
+                {paso.titulo}
+              </h3>
+              <p className="mt-1 text-sm text-[var(--color-ink-soft)]">{paso.texto}</p>
             </li>
           ))}
         </ol>

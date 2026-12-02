@@ -44,40 +44,31 @@ const TABLA = [
 
 export default function CuantosVentiladoresNecesitoPage() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <main className="bg-[var(--color-cream)]">
       <div className="relative mx-auto max-w-3xl px-4 pb-24 pt-16 sm:pb-16">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
-        <Link href="/blog" className="text-sm font-medium text-[var(--color-teal)] underline">
+        <Link href="/blog" className="text-sm font-medium text-[var(--color-navy)] underline">
           ← Volver al blog
         </Link>
 
-        <h1 className="mt-4 font-heading text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mt-4 font-heading text-3xl font-medium text-[var(--color-navy)] md:text-4xl">
           {entrada.titulo}
         </h1>
-        <p className="mt-2 text-sm text-slate-400">Publicado el 14 de septiembre de 2026</p>
+        <p className="mt-2 text-sm text-[var(--color-ink-soft)]">Publicado el 14 de septiembre de 2026</p>
 
-        <p className="mt-6 text-slate-300">
+        <p className="mt-6 text-[var(--color-ink-soft)]">
           Es la pregunta más común antes de rentar o comprar equipo de ventilación: ¿un solo
           ventilador alcanza, o necesito varios? La respuesta depende del tamaño real de tu
           espacio y de la cobertura de cada modelo — aquí te explicamos cómo calcularlo con datos
           reales, no al ojo.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Primero, mide tu espacio
         </h2>
-        <p className="mt-2 text-slate-300">
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           Multiplica el largo por el ancho del área que necesitas ventilar o enfriar para obtener
           los metros cuadrados (m²). Si es un espacio cerrado (bodega, taller, salón techado),
           considera también la altura del techo: espacios muy altos dispersan el aire hacia
@@ -86,13 +77,13 @@ export default function CuantosVentiladoresNecesitoPage() {
           dispersa con más libertad.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Cobertura real de cada modelo
         </h2>
-        <div className="mt-3 overflow-x-auto rounded-lg bg-white p-4 shadow-sm">
+        <div className="mt-3 overflow-x-auto rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-4">
           <table className="w-full min-w-[560px] border-collapse text-sm">
             <thead>
-              <tr className="bg-[var(--color-navy)] text-left text-xs text-white">
+              <tr className="bg-[var(--color-navy)] text-left text-xs text-[var(--color-cream)]">
                 <th className="p-2">Modelo</th>
                 <th className="p-2">Cobertura</th>
                 <th className="p-2">Ideal para</th>
@@ -100,18 +91,18 @@ export default function CuantosVentiladoresNecesitoPage() {
             </thead>
             <tbody>
               {TABLA.map((fila) => (
-                <tr key={fila.modelo} className="border-b border-slate-100">
-                  <td className="p-2 font-medium text-slate-800">{fila.modelo}</td>
+                <tr key={fila.modelo} className="border-b border-[var(--color-line)]">
+                  <td className="p-2 font-medium text-[var(--color-navy)]">{fila.modelo}</td>
                   <td className="p-2">{fila.cobertura}</td>
-                  <td className="p-2 text-slate-600">{fila.idealPara}</td>
+                  <td className="p-2 text-[var(--color-ink-soft)]">{fila.idealPara}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">Un ejemplo práctico</h2>
-        <p className="mt-2 text-slate-300">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">Un ejemplo práctico</h2>
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           Si tu salón de eventos mide 800 m², un solo ventilador de piso (400–500 m² de
           cobertura) no va a alcanzar a cubrir todo el espacio de forma uniforme — necesitarías
           al menos 2 unidades, o combinarlos con un ventilador giratorio para reforzar una zona
@@ -121,25 +112,25 @@ export default function CuantosVentiladoresNecesitoPage() {
           suelo y queda fijo trabajando todos los días.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Cuando un solo modelo no basta
         </h2>
-        <p className="mt-2 text-slate-300">
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           No tienes que quedarte con un solo tipo de equipo: puedes combinar uno o varios modelos
           para armar un sistema de ventilación acorde a las necesidades de tu evento o negocio —
           por ejemplo, ventiladores de piso para cobertura general más un enfriador evaporativo en
           la zona donde más calor se concentra.
         </p>
 
-        <div className="mt-10 rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur">
-          <p className="text-slate-300">
+        <div className="mt-10 rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5">
+          <p className="text-[var(--color-ink-soft)]">
             ¿No estás seguro de cuántos equipos necesitas? Cotiza por WhatsApp y te ayudamos a
             calcularlo según tu espacio — tenemos cobertura en {listaCiudades()} (
             {sucursales.length} sucursales).
           </p>
           <Link
             href="/#catalogo"
-            className="mt-4 inline-flex items-center rounded-md bg-[var(--color-teal)] px-5 py-2.5 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-[var(--color-teal-dark)]"
+            className="mt-4 inline-flex items-center rounded-md border border-[var(--color-navy)] bg-[var(--color-navy)] px-5 py-2.5 text-sm font-semibold text-[var(--color-cream)] transition hover:bg-transparent hover:text-[var(--color-navy)]"
           >
             Ver catálogo completo
           </Link>

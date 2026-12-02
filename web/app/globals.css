@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f2e8;
+  --foreground: #0b1f33;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
+  --font-sans: var(--font-dmsans);
 }
 
 body {
@@ -17,15 +17,35 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Paleta fija de marca: hueso + navy (los mismos dos colores del logo).
+   Dirección premium/elegante aprobada: sin acento de color brillante —
+   --color-teal/-dark quedan igual por compatibilidad con código viejo que
+   los referencia, pero los componentes nuevos/actualizados ya no deben
+   usarlos como relleno de botón; usan --color-navy (texto/borde) sobre
+   --color-cream (fondo) en su lugar. */
 :root {
   --color-navy: #0b1f33;
   --color-navy-light: #13314d;
   --color-teal: #22d3d3;
   --color-teal-dark: #159999;
+  --color-cream: #f6f2e8;
+  --color-cream-deep: #ece4d2;
+  --color-line: rgba(11, 31, 51, 0.15);
+  --color-ink-soft: rgba(11, 31, 51, 0.7);
 }
 
 .font-heading {
-  font-family: var(--font-barlow), system-ui, sans-serif;
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 @keyframes fade-in-up {
@@ -53,8 +73,8 @@ body {
 .tarjeta-3d:hover {
   transform: perspective(900px) rotateX(var(--rot-x)) rotateY(var(--rot-y)) translateY(-0.25rem);
   box-shadow:
-    0 1.5rem 2.5rem -1rem rgba(34, 211, 211, 0.25),
-    0 0.5rem 1.25rem -0.5rem rgba(0, 0, 0, 0.35);
+    0 1.5rem 2.5rem -1rem rgba(11, 31, 51, 0.18),
+    0 0.5rem 1.25rem -0.5rem rgba(0, 0, 0, 0.25);
 }
 
 .tarjeta-3d::after {
@@ -62,7 +82,7 @@ body {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: radial-gradient(16rem 12rem at var(--gx) var(--gy), rgba(34, 211, 211, 0.16), transparent 60%);
+  background: radial-gradient(16rem 12rem at var(--gx) var(--gy), rgba(11, 31, 51, 0.08), transparent 60%);
   opacity: 0;
   transition: opacity 0.2s ease-out;
   pointer-events: none;

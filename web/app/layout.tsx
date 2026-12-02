@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Inter, Barlow_Condensed } from "next/font/google";
+import { DM_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { CarritoProvider } from "@/lib/carrito-context";
 import { sucursales } from "@/lib/sucursales";
@@ -13,11 +13,12 @@ import BotonWhatsapp from "@/components/BotonWhatsapp";
 import BotonInstagram from "@/components/BotonInstagram";
 import BarraCtaMovil from "@/components/BarraCtaMovil";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const barlow = Barlow_Condensed({
+const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-dmsans" });
+const playfair = Playfair_Display({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
-  variable: "--font-barlow",
+  style: ["normal", "italic"],
+  variable: "--font-playfair",
 });
 
 // Título y descripción recortados a los límites seguros de un buscador
@@ -60,7 +61,7 @@ const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body className={`${inter.variable} ${barlow.variable} font-sans antialiased`}>
+      <body className={`${dmSans.variable} ${playfair.variable} font-sans antialiased`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZACION_JSON_LD) }}

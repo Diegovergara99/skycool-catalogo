@@ -42,16 +42,7 @@ const breadcrumbJsonLd = construirBreadcrumbJsonLd([
 
 export default function VentiladorGiratorioPage() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <main className="bg-[var(--color-cream)]">
       <div className="relative mx-auto max-w-4xl px-4 pb-24 pt-16 sm:pb-16">
         <script
           type="application/ld+json"
@@ -62,35 +53,35 @@ export default function VentiladorGiratorioPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
 
-        <a href="/#catalogo" className="text-sm font-medium text-[var(--color-teal)] underline">
+        <a href="/#catalogo" className="text-sm font-medium text-[var(--color-navy)] underline">
           ← Volver al catálogo
         </a>
 
-        <h1 className="mt-4 font-heading text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mt-4 font-heading text-3xl font-medium text-[var(--color-navy)] md:text-4xl">
           Ventilador giratorio — compacto, portátil y para espacios pequeños
         </h1>
 
-        <p className="mt-4 text-slate-300">
+        <p className="mt-4 text-[var(--color-ink-soft)]">
           El más ligero y compacto de la línea SkyCool: solo 29 kg, frente a los 60 kg del
           ventilador de piso. Ideal para espacios chicos o para enfriamiento puntual dentro de un
           área más grande. Oscila para cubrir más superficie sin ocupar tanto espacio.
         </p>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2">
-          <div className="rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur">
-            <h2 className="font-heading text-lg font-bold text-[var(--color-teal)]">
+          <div className="rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5">
+            <h2 className="font-heading text-lg font-medium text-[var(--color-navy)]">
               Rentas si...
             </h2>
-            <p className="mt-2 text-sm text-slate-300">
+            <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
               Es para un evento pequeño o para enfriar una zona específica dentro de un espacio
               más grande. Incluye entrega, instalación en sitio y recolección al terminar.
             </p>
           </div>
-          <div className="rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur">
-            <h2 className="font-heading text-lg font-bold text-[var(--color-teal)]">
+          <div className="rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5">
+            <h2 className="font-heading text-lg font-medium text-[var(--color-navy)]">
               Compras si...
             </h2>
-            <p className="mt-2 text-sm text-slate-300">
+            <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
               Necesitas ventilación permanente en una oficina o taller chico que no requiere un
               equipo grande. Incluye garantía de 3 años.
             </p>

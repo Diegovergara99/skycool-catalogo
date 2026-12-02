@@ -25,7 +25,7 @@ const TESTIMONIOS: Testimonio[] = [
 
 function Estrellas() {
   return (
-    <div className="flex gap-0.5 text-[var(--color-teal-dark)]" aria-label="5 de 5 estrellas">
+    <div className="flex gap-0.5 text-[var(--color-navy)]" aria-label="5 de 5 estrellas">
       {Array.from({ length: 5 }).map((_, i) => (
         <svg key={i} viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" className="h-4 w-4">
           <path d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.2 6-5.4-3-5.4 3 1.2-6-4.4-4.1 6-.7z" />
@@ -37,10 +37,10 @@ function Estrellas() {
 
 export default function Testimonios() {
   return (
-    <section className="bg-white py-16">
+    <section className="bg-[var(--color-cream)] py-16">
       <div className="mx-auto max-w-6xl px-4">
         <SectionEyebrow>Reseñas reales</SectionEyebrow>
-        <h2 className="mt-3 font-heading text-3xl font-bold text-[var(--color-navy)]">
+        <h2 className="mt-3 font-heading text-3xl font-medium text-[var(--color-navy)]">
           Lo que dicen nuestros clientes
         </h2>
 
@@ -48,11 +48,13 @@ export default function Testimonios() {
           {TESTIMONIOS.map((t) => (
             <figure
               key={t.nombre}
-              className="rounded-lg border border-slate-200 bg-slate-50 p-5 shadow-sm"
+              className="rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5"
             >
               <Estrellas />
-              <blockquote className="mt-3 text-sm text-slate-600">“{t.opinion}”</blockquote>
-              <figcaption className="mt-4 font-heading font-bold text-[var(--color-navy)]">
+              <blockquote className="mt-3 text-sm text-[var(--color-ink-soft)]">
+                “{t.opinion}”
+              </blockquote>
+              <figcaption className="mt-4 font-heading font-medium italic text-[var(--color-navy)]">
                 {t.nombre}
               </figcaption>
             </figure>

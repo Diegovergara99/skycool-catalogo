@@ -70,9 +70,9 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
       ref={cardRef}
       onMouseMove={inclinar}
       onMouseLeave={enderezar}
-      className="tarjeta-3d group relative flex flex-1 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm"
+      className="tarjeta-3d group relative flex flex-1 flex-col overflow-hidden rounded-xl border border-[var(--color-line)] bg-[var(--color-cream-deep)]"
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-50">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--color-cream)]">
         <Image
           src={producto.imagen}
           alt={producto.nombre}
@@ -83,17 +83,17 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
       </div>
       <div className="flex flex-1 flex-col gap-3 p-5">
         <div>
-          <h3 className="font-heading text-xl font-semibold text-[var(--color-navy)]">
+          <h3 className="font-heading text-xl font-medium text-[var(--color-navy)]">
             {producto.nombre}
           </h3>
-          <p className="text-sm text-slate-500">{producto.descripcion}</p>
+          <p className="text-sm text-[var(--color-ink-soft)]">{producto.descripcion}</p>
         </div>
 
         {producto.variantes.length > 1 && (
-          <label className="text-sm font-medium text-slate-600">
+          <label className="text-sm font-medium text-[var(--color-ink-soft)]">
             Modelo
             <select
-              className="mt-1 w-full rounded-md border border-slate-300 p-2 text-sm"
+              className="mt-1 w-full rounded-md border border-[var(--color-line)] bg-[var(--color-cream)] p-2 text-sm text-[var(--color-navy)]"
               value={varianteId}
               onChange={(e) => setVarianteId(e.target.value)}
             >
@@ -139,7 +139,7 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
         )}
 
         {tieneRenta && (
-          <div className="flex rounded-md border border-slate-300 p-1 text-sm font-medium">
+          <div className="flex rounded-md border border-[var(--color-line)] p-1 text-sm font-medium">
             {(["renta", "venta"] as const).map((opcion) => (
               <button
                 key={opcion}
@@ -148,8 +148,8 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
                 onClick={() => setTipo(opcion)}
                 className={`flex-1 rounded py-2 transition ${
                   tipo === opcion
-                    ? "bg-[var(--color-navy)] text-white"
-                    : "text-slate-500"
+                    ? "border border-[var(--color-navy)] bg-[var(--color-cream)] text-[var(--color-navy)]"
+                    : "border border-transparent text-[var(--color-ink-soft)]"
                 }`}
               >
                 {opcion === "renta" ? "Renta / día" : "Venta"}
@@ -159,7 +159,7 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
         )}
 
         {tipo === "renta" && (
-          <div className="flex rounded-md border border-slate-200 p-1 text-xs font-medium">
+          <div className="flex rounded-md border border-[var(--color-line)] p-1 text-xs font-medium">
             {([1, 3] as const).map((opcion) => (
               <button
                 key={opcion}
@@ -168,8 +168,8 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
                 onClick={() => setDias(opcion)}
                 className={`flex-1 rounded py-1.5 transition ${
                   dias === opcion
-                    ? "bg-[var(--color-teal)] text-[var(--color-navy)]"
-                    : "text-slate-500"
+                    ? "border border-[var(--color-navy)] bg-[var(--color-cream)] text-[var(--color-navy)]"
+                    : "border border-transparent text-[var(--color-ink-soft)]"
                 }`}
               >
                 {opcion === 1 ? "1 día" : "3 días (-15%)"}
@@ -178,15 +178,15 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
           </div>
         )}
 
-        <ul className="grid grid-cols-2 gap-x-3 gap-y-1 text-xs text-slate-500">
+        <ul className="grid grid-cols-2 gap-x-3 gap-y-1 text-xs text-[var(--color-ink-soft)]">
           {specs.map((s) => (
             <li key={s.label}>
-              <span className="font-medium text-slate-700">{s.label}:</span> {s.valor}
+              <span className="font-medium text-[var(--color-navy)]">{s.label}:</span> {s.valor}
             </li>
           ))}
         </ul>
 
-        <p className="flex items-center gap-1.5 text-xs font-medium text-[var(--color-teal-dark)]">
+        <p className="flex items-center gap-1.5 text-xs font-medium text-[var(--color-navy)]">
           <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" className="h-3.5 w-3.5">
             <path
               fillRule="evenodd"
@@ -197,17 +197,17 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
           {tipo === "renta" ? "Entrega e instalación incluida" : "Garantía de 3 años"}
         </p>
 
-        <div className="mt-auto flex items-center justify-between pt-2">
+        <div className="mt-auto flex items-center justify-between border-t border-[var(--color-line)] pt-3">
           <div className="flex items-baseline gap-1">
-            <span className="font-heading text-2xl font-bold text-[var(--color-navy)]">
+            <span className="font-heading text-2xl font-medium italic text-[var(--color-navy)]">
               {formatMoneda(precioMostrado)}
             </span>
-            <span className="text-xs text-slate-400">+ IVA</span>
+            <span className="text-xs text-[var(--color-ink-soft)]">+ IVA</span>
           </div>
           <button
             type="button"
             onClick={agregar}
-            className="rounded-md bg-[var(--color-teal)] px-4 py-2 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-[var(--color-teal-dark)]"
+            className="rounded-md border border-[var(--color-navy)] bg-[var(--color-cream)] px-4 py-2 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-[var(--color-navy)] hover:text-[var(--color-cream)]"
           >
             Agregar al carrito
           </button>

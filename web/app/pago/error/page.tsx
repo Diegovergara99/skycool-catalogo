@@ -14,13 +14,13 @@ export default function PagoErrorPage() {
       <h1 className="font-heading text-3xl font-bold text-[var(--color-navy)]">
         No pudimos procesar tu pago
       </h1>
-      <p className="mt-3 text-slate-600">
+      <p className="mt-3 text-[var(--color-ink-soft)]">
         Tu pago no se completó. Puedes intentarlo de nuevo desde el carrito, o cotizar y
         coordinar el pago directamente por WhatsApp.
       </p>
       <Link
         href="/#catalogo"
-        className="mt-6 rounded-md bg-[var(--color-teal)] px-6 py-3 font-semibold text-[var(--color-navy)]"
+        className="mt-6 rounded-md border border-[var(--color-navy)] bg-[var(--color-navy)] px-6 py-3 font-semibold text-[var(--color-cream)] transition hover:bg-transparent hover:text-[var(--color-navy)]"
       >
         Volver al catálogo
       </Link>

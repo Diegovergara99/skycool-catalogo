@@ -29,24 +29,17 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <main className="bg-[var(--color-cream)]">
       <div className="relative mx-auto max-w-4xl px-4 pb-24 pt-16 sm:pb-16">
-        <Link href="/" className="text-sm font-medium text-[var(--color-teal)] underline">
+        <Link href="/" className="text-sm font-medium text-[var(--color-navy)] underline">
           ← Volver al inicio
         </Link>
 
-        <SectionEyebrow variant="dark">Guías</SectionEyebrow>
-        <h1 className="mt-3 font-heading text-3xl font-bold text-white md:text-4xl">Blog</h1>
-        <p className="mt-4 text-slate-300">
+        <SectionEyebrow>Guías</SectionEyebrow>
+        <h1 className="mt-3 font-heading text-3xl font-medium text-[var(--color-navy)] md:text-4xl">
+          Blog
+        </h1>
+        <p className="mt-4 text-[var(--color-ink-soft)]">
           Guías prácticas para elegir y rentar equipo de ventilación industrial, con datos reales
           de nuestro catálogo.
         </p>
@@ -56,13 +49,13 @@ export default function BlogPage() {
             <Link
               key={entrada.slug}
               href={`/blog/${entrada.slug}`}
-              className="group rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+              className="group rounded-xl border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-6 transition hover:-translate-y-1"
             >
-              <h2 className="font-heading text-lg font-bold text-[var(--color-navy)] group-hover:text-[var(--color-teal-dark)]">
+              <h2 className="font-heading text-lg font-medium text-[var(--color-navy)]">
                 {entrada.titulo}
               </h2>
-              <p className="mt-2 text-sm text-slate-600">{entrada.descripcion}</p>
-              <span className="mt-4 inline-block text-sm font-medium text-[var(--color-teal-dark)] underline">
+              <p className="mt-2 text-sm text-[var(--color-ink-soft)]">{entrada.descripcion}</p>
+              <span className="mt-4 inline-block text-sm font-medium text-[var(--color-navy)] underline">
                 Leer más
               </span>
             </Link>

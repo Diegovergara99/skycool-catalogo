@@ -58,7 +58,7 @@ export default function Carrito() {
       aria-modal="true"
       aria-label="Carrito"
     >
-      <div className="flex h-full w-full max-w-md flex-col bg-white p-6 shadow-xl">
+      <div className="flex h-full w-full max-w-md flex-col bg-[var(--color-cream)] p-6 shadow-xl">
         <div className="flex items-center justify-between">
           <h2 className="font-heading text-2xl font-bold text-[var(--color-navy)]">Tu carrito</h2>
           <button
@@ -66,7 +66,7 @@ export default function Carrito() {
             type="button"
             onClick={cerrarCarrito}
             aria-label="Cerrar carrito"
-            className="flex h-10 w-10 items-center justify-center text-2xl text-slate-400"
+            className="flex h-10 w-10 items-center justify-center text-2xl text-[var(--color-ink-soft)]"
           >
             ×
           </button>
@@ -74,7 +74,7 @@ export default function Carrito() {
 
         <div className="mt-6 flex-1 space-y-4 overflow-y-auto">
           {carritoVacio && (
-            <p className="text-sm text-slate-500">
+            <p className="text-sm text-[var(--color-ink-soft)]">
               Tu carrito está vacío. Agrega productos del catálogo.
             </p>
           )}
@@ -84,11 +84,11 @@ export default function Carrito() {
             return (
               <div
                 key={clave}
-                className="flex items-start justify-between gap-3 border-b border-slate-100 pb-4"
+                className="flex items-start justify-between gap-3 border-b border-[var(--color-line)] pb-4"
               >
                 <div>
                   <p className="font-medium text-[var(--color-navy)]">{item.nombreProducto}</p>
-                  <p className="text-xs text-slate-500">
+                  <p className="text-xs text-[var(--color-ink-soft)]">
                     {item.nombreVariante} ·{" "}
                     {item.tipo === "renta"
                       ? `Renta ${item.dias === 3 ? "3 días (-15%)" : "1 día"}`
@@ -98,7 +98,7 @@ export default function Carrito() {
                     <button
                       type="button"
                       onClick={() => actualizarCantidad(clave, item.cantidad - 1)}
-                      className="flex h-11 w-11 items-center justify-center rounded border border-slate-300 text-sm"
+                      className="flex h-11 w-11 items-center justify-center rounded border border-[var(--color-line)] text-sm"
                       aria-label={`Disminuir cantidad de ${item.nombreProducto}`}
                     >
                       −
@@ -107,7 +107,7 @@ export default function Carrito() {
                     <button
                       type="button"
                       onClick={() => actualizarCantidad(clave, item.cantidad + 1)}
-                      className="flex h-11 w-11 items-center justify-center rounded border border-slate-300 text-sm"
+                      className="flex h-11 w-11 items-center justify-center rounded border border-[var(--color-line)] text-sm"
                       aria-label={`Aumentar cantidad de ${item.nombreProducto}`}
                     >
                       +
@@ -131,9 +131,9 @@ export default function Carrito() {
           })}
         </div>
 
-        <div className="mt-6 border-t border-slate-200 pt-4">
+        <div className="mt-6 border-t border-[var(--color-line)] pt-4">
           <p className="text-lg font-bold text-[var(--color-navy)]">
-            Subtotal: {formatMoneda(subtotal)} <span className="text-sm font-normal text-slate-400">+ IVA</span>
+            Subtotal: {formatMoneda(subtotal)} <span className="text-sm font-normal text-[var(--color-ink-soft)]">+ IVA</span>
           </p>
 
           {error && !direccionAbierta && (
@@ -141,7 +141,7 @@ export default function Carrito() {
           )}
 
           {!carritoVacio && (
-            <p className="mt-4 text-xs text-slate-500">
+            <p className="mt-4 text-xs text-[var(--color-ink-soft)]">
               ¿Necesitas respuesta rápida? Cotiza por WhatsApp. ¿Cotización formal para tu
               empresa o pago inmediato? Usa las opciones de abajo.
             </p>
@@ -156,17 +156,17 @@ export default function Carrito() {
             rel="noreferrer"
             aria-disabled={carritoVacio}
             className={`mt-2 block rounded-md py-4 text-center text-lg font-semibold text-white ${
-              carritoVacio ? "pointer-events-none bg-slate-300" : "bg-green-600 hover:bg-green-700"
+              carritoVacio ? "pointer-events-none bg-[var(--color-line)]" : "bg-green-600 hover:bg-green-700"
             }`}
           >
             Cotizar por WhatsApp
           </a>
 
           {estadoRenta !== "sin_renta" && (
-            <label className="mt-4 block text-sm font-medium text-slate-600">
+            <label className="mt-4 block text-sm font-medium text-[var(--color-ink-soft)]">
               Tu ciudad
               <select
-                className="mt-1 w-full rounded-md border border-slate-300 p-2 text-sm"
+                className="mt-1 w-full rounded-md border border-[var(--color-line)] p-2 text-sm"
                 value={ciudad}
                 onChange={(e) => setCiudad(e.target.value)}
               >
@@ -193,7 +193,7 @@ export default function Carrito() {
               type="button"
               disabled={carritoVacio}
               onClick={() => setCotizacionAbierta(true)}
-              className="rounded-md border border-[var(--color-navy)] py-2 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:border-slate-200 disabled:text-slate-400"
+              className="rounded-md border border-[var(--color-navy)] py-2 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-[var(--color-cream-deep)] disabled:cursor-not-allowed disabled:border-[var(--color-line)] disabled:text-[var(--color-ink-soft)]"
             >
               Cotización PDF
             </button>
@@ -203,7 +203,7 @@ export default function Carrito() {
                 type="button"
                 disabled={carritoVacio}
                 onClick={() => setDireccionAbierta(true)}
-                className="rounded-md bg-[var(--color-teal)] py-2 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-[var(--color-teal-dark)] disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400"
+                className="rounded-md border border-[var(--color-navy)] bg-[var(--color-navy)] py-2 text-sm font-semibold text-[var(--color-cream)] transition hover:bg-transparent hover:text-[var(--color-navy)] disabled:cursor-not-allowed disabled:bg-[var(--color-line)] disabled:text-[var(--color-ink-soft)]"
               >
                 Pagar en línea
               </button>
@@ -213,7 +213,7 @@ export default function Carrito() {
               <button
                 type="button"
                 disabled
-                className="rounded-md bg-slate-100 py-2 text-sm font-semibold text-slate-400"
+                className="rounded-md bg-[var(--color-cream-deep)] py-2 text-sm font-semibold text-[var(--color-ink-soft)]"
               >
                 Selecciona tu ciudad
               </button>

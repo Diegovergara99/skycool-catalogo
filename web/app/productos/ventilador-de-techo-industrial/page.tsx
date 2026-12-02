@@ -48,16 +48,7 @@ const TAMANOS = [
 
 export default function VentiladorDeTechoPage() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <main className="bg-[var(--color-cream)]">
       <div className="relative mx-auto max-w-4xl px-4 pb-24 pt-16 sm:pb-16">
         <script
           type="application/ld+json"
@@ -68,28 +59,28 @@ export default function VentiladorDeTechoPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
 
-        <a href="/#catalogo" className="text-sm font-medium text-[var(--color-teal)] underline">
+        <a href="/#catalogo" className="text-sm font-medium text-[var(--color-navy)] underline">
           ← Volver al catálogo
         </a>
 
-        <h1 className="mt-4 font-heading text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mt-4 font-heading text-3xl font-medium text-[var(--color-navy)] md:text-4xl">
           Ventilador de techo industrial — ventilación permanente para naves y bodegas grandes
         </h1>
 
-        <p className="mt-4 text-slate-300">
+        <p className="mt-4 text-[var(--color-ink-soft)]">
           La serie W.FANS está pensada para espacios que necesitan ventilación todos los días, no
           solo para un evento: naves industriales, bodegas grandes, gimnasios y plantas de
           producción. A diferencia de nuestros equipos de renta, este ventilador es de
           instalación fija — se compra, se instala una vez, y no es equipo de renta.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Tres tamaños según el espacio
         </h2>
-        <div className="mt-3 overflow-x-auto rounded-lg bg-white p-4 shadow-sm">
+        <div className="mt-3 overflow-x-auto rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-4">
           <table className="w-full min-w-[480px] border-collapse text-sm">
             <thead>
-              <tr className="bg-[var(--color-navy)] text-left text-xs text-white">
+              <tr className="bg-[var(--color-navy)] text-left text-xs text-[var(--color-cream)]">
                 <th className="p-2">Modelo</th>
                 <th className="p-2">Diámetro</th>
                 <th className="p-2">Cobertura</th>
@@ -98,8 +89,8 @@ export default function VentiladorDeTechoPage() {
             </thead>
             <tbody>
               {TAMANOS.map((t) => (
-                <tr key={t.modelo} className="border-b border-slate-100">
-                  <td className="p-2 font-medium text-slate-800">{t.modelo}</td>
+                <tr key={t.modelo} className="border-b border-[var(--color-line)]">
+                  <td className="p-2 font-medium text-[var(--color-navy)]">{t.modelo}</td>
                   <td className="p-2">{t.diametro}</td>
                   <td className="p-2">{t.cobertura}</td>
                   <td className="p-2 text-right">{t.precio}</td>
@@ -109,10 +100,10 @@ export default function VentiladorDeTechoPage() {
           </table>
         </div>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Por qué un ventilador de techo y no uno de piso
         </h2>
-        <p className="mt-2 text-slate-300">
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           No ocupa espacio en el suelo (importante en bodegas con montacargas o pasillos de
           trabajo), mueve el aire de todo el espacio de forma uniforme, y con motor síncrono de
           imán permanente (PMSM) consume menos energía operando todo el día que varios
@@ -120,7 +111,7 @@ export default function VentiladorDeTechoPage() {
           no interfiere con el trabajo debajo.
         </p>
 
-        <p className="mt-6 text-sm text-slate-400">
+        <p className="mt-6 text-sm text-[var(--color-ink-soft)]">
           Garantía de 3 años contra defectos de fábrica. Solo venta — no disponible en renta, por
           ser equipo de instalación fija.
         </p>

@@ -26,20 +26,13 @@ const FOTOS = [
 
 export default function Instalaciones() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black py-16">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-24 top-0 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <section className="bg-[var(--color-cream)] py-16">
       <div className="relative mx-auto max-w-6xl px-4">
-        <SectionEyebrow variant="dark">Casos reales</SectionEyebrow>
-        <h2 className="mt-3 font-heading text-3xl font-bold text-white">Instalaciones reales</h2>
-        <p className="mt-2 text-slate-300">
+        <SectionEyebrow>Casos reales</SectionEyebrow>
+        <h2 className="mt-3 font-heading text-3xl font-medium text-[var(--color-navy)]">
+          Instalaciones reales
+        </h2>
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           Equipo SkyCool trabajando en sitio, no solo en catálogo.
         </p>
 
@@ -47,9 +40,9 @@ export default function Instalaciones() {
           {FOTOS.map((foto) => (
             <figure
               key={foto.src}
-              className="group overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+              className="group overflow-hidden rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] transition hover:-translate-y-1"
             >
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--color-cream)]">
                 <Image
                   src={foto.src}
                   alt={foto.alt}
@@ -58,7 +51,9 @@ export default function Instalaciones() {
                   className="object-cover transition duration-300 group-hover:scale-110"
                 />
               </div>
-              <figcaption className="p-3 text-xs text-slate-500">{foto.descripcion}</figcaption>
+              <figcaption className="p-3 text-xs text-[var(--color-ink-soft)]">
+                {foto.descripcion}
+              </figcaption>
             </figure>
           ))}
         </div>

@@ -12,8 +12,8 @@ export default function BarraCtaMovil() {
   const link = construirLinkWhatsappMensaje(WHATSAPP_NUMERO, MENSAJE_SALUDO);
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-3 border-t border-white/10 bg-[var(--color-navy)]/95 px-4 py-3 backdrop-blur sm:hidden">
-      <p className="text-sm font-medium text-white">¿Dudas? Cotiza gratis</p>
+    <div className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-3 border-t border-[var(--color-line)] bg-[var(--color-cream)]/95 px-4 py-3 backdrop-blur sm:hidden">
+      <p className="text-sm font-medium text-[var(--color-navy)]">¿Dudas? Cotiza gratis</p>
       <a
         href={link}
         target="_blank"

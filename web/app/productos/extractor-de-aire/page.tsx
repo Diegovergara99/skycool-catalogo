@@ -42,16 +42,7 @@ const breadcrumbJsonLd = construirBreadcrumbJsonLd([
 
 export default function ExtractorDeAirePage() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <main className="bg-[var(--color-cream)]">
       <div className="relative mx-auto max-w-4xl px-4 pb-24 pt-16 sm:pb-16">
         <script
           type="application/ld+json"
@@ -62,34 +53,34 @@ export default function ExtractorDeAirePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
 
-        <a href="/#catalogo" className="text-sm font-medium text-[var(--color-teal)] underline">
+        <a href="/#catalogo" className="text-sm font-medium text-[var(--color-navy)] underline">
           ← Volver al catálogo
         </a>
 
-        <h1 className="mt-4 font-heading text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mt-4 font-heading text-3xl font-medium text-[var(--color-navy)] md:text-4xl">
           Extractor de aire industrial — ventilación forzada para interiores
         </h1>
 
-        <p className="mt-4 text-slate-300">
+        <p className="mt-4 text-[var(--color-ink-soft)]">
           Ventilador de extracción para espacios cerrados que necesitan intercambio de aire
           forzado: talleres, bodegas cerradas, cocinas industriales. A diferencia de los
           ventiladores de circulación, este saca el aire caliente o viciado hacia afuera en vez
           de solo moverlo dentro del mismo espacio.
         </p>
 
-        <div className="mt-6 rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur">
-          <h2 className="font-heading text-lg font-bold text-[var(--color-teal)]">
+        <div className="mt-6 rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5">
+          <h2 className="font-heading text-lg font-medium text-[var(--color-navy)]">
             Ventajas técnicas
           </h2>
-          <p className="mt-2 text-sm text-slate-300">
+          <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
             Motor DC (corriente continua), más eficiente y silencioso que uno de corriente
             alterna. Flujo de aire de 38,000 m³/h con menos de 70 dB de ruido. Equipo de
-            instalación fija — <strong className="text-white">solo venta</strong>, no disponible
+            instalación fija — <strong className="text-[var(--color-navy)]">solo venta</strong>, no disponible
             en renta.
           </p>
         </div>
 
-        <p className="mt-6 text-sm text-slate-400">
+        <p className="mt-6 text-sm text-[var(--color-ink-soft)]">
           Garantía de 3 años contra defectos de fábrica.
         </p>
 

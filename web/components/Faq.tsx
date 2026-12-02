@@ -34,41 +34,31 @@ const PREGUNTAS = [
 
 export default function Faq() {
   return (
-    <section
-      id="preguntas-frecuentes"
-      className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black py-16"
-    >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <section id="preguntas-frecuentes" className="bg-[var(--color-cream)] py-16">
       <div className="relative mx-auto max-w-3xl px-4">
-        <SectionEyebrow variant="dark">Dudas frecuentes</SectionEyebrow>
-        <h2 className="mt-3 font-heading text-3xl font-bold text-white">Preguntas frecuentes</h2>
+        <SectionEyebrow>Dudas frecuentes</SectionEyebrow>
+        <h2 className="mt-3 font-heading text-3xl font-medium text-[var(--color-navy)]">
+          Preguntas frecuentes
+        </h2>
 
         <div className="mt-8 space-y-3">
           {PREGUNTAS.map((item) => (
             <details
               key={item.pregunta}
-              className="group rounded-lg border border-white/10 bg-white/5 p-4 backdrop-blur open:bg-white/10"
+              className="group rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-4 open:bg-[var(--color-cream-deep)]"
             >
-              <summary className="cursor-pointer list-none font-heading text-base font-semibold text-white marker:content-none">
+              <summary className="cursor-pointer list-none font-heading text-base font-medium text-[var(--color-navy)] marker:content-none">
                 <span className="flex items-center justify-between gap-3">
                   {item.pregunta}
                   <span
                     aria-hidden="true"
-                    className="text-[var(--color-teal)] transition group-open:rotate-45"
+                    className="text-[var(--color-navy)] transition group-open:rotate-45"
                   >
                     +
                   </span>
                 </span>
               </summary>
-              <p className="mt-2 text-sm text-slate-300">{item.respuesta}</p>
+              <p className="mt-2 text-sm text-[var(--color-ink-soft)]">{item.respuesta}</p>
             </details>
           ))}
         </div>

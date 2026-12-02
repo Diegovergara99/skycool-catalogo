@@ -44,49 +44,40 @@ const COMPARACION = [
 
 export default function VentiladorPisoVsTechoPage() {
   return (
-    <main className="relative overflow-hidden bg-gradient-to-br from-[var(--color-navy)] via-[#081420] to-black">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[var(--color-teal)] opacity-10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-[var(--color-teal-dark)] opacity-10 blur-3xl"
-      />
-
+    <main className="bg-[var(--color-cream)]">
       <div className="relative mx-auto max-w-3xl px-4 pb-24 pt-16 sm:pb-16">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
-        <Link href="/blog" className="text-sm font-medium text-[var(--color-teal)] underline">
+        <Link href="/blog" className="text-sm font-medium text-[var(--color-navy)] underline">
           ← Volver al blog
         </Link>
 
-        <h1 className="mt-4 font-heading text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mt-4 font-heading text-3xl font-medium text-[var(--color-navy)] md:text-4xl">
           {entrada.titulo}
         </h1>
-        <p className="mt-2 text-sm text-slate-400">Publicado el 14 de septiembre de 2026</p>
+        <p className="mt-2 text-sm text-[var(--color-ink-soft)]">Publicado el 14 de septiembre de 2026</p>
 
-        <p className="mt-6 text-slate-300">
+        <p className="mt-6 text-[var(--color-ink-soft)]">
           Ambos mueven grandes volúmenes de aire, pero resuelven necesidades muy distintas: uno es
           para lo temporal y portátil, el otro para lo permanente y fijo. Aquí la diferencia real,
           con specs de catálogo.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Ventilador de piso — portátil y flexible
         </h2>
-        <p className="mt-2 text-slate-300">
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           Diámetro de 1.25 m, 60 kg de peso, cobertura de 400 a 500 m² y alcance de hasta 30–40 m
           según el modelo (110V o 220V). Se puede rentar por $950 al día (incluye entrega,
           instalación en sitio y recolección al terminar) o comprar por $23,520 para uso
           permanente. Su ventaja principal es que se mueve de un lugar a otro según lo necesites.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">
           Ventilador de techo industrial — instalación fija
         </h2>
-        <p className="mt-2 text-slate-300">
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           La serie W.FANS viene en tres tamaños (W14, W20, W26) con coberturas de 804, 1,520 y
           2,462 m² respectivamente. Usa un motor síncrono de imán permanente (PMSM) que consume
           menos energía operando todo el día que varios ventiladores de piso encendidos al mismo
@@ -94,11 +85,11 @@ export default function VentiladorPisoVsTechoPage() {
           en renta porque requiere instalación fija en el techo.
         </p>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">Comparación directa</h2>
-        <div className="mt-3 overflow-x-auto rounded-lg bg-white p-4 shadow-sm">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">Comparación directa</h2>
+        <div className="mt-3 overflow-x-auto rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-4">
           <table className="w-full min-w-[560px] border-collapse text-sm">
             <thead>
-              <tr className="bg-[var(--color-navy)] text-left text-xs text-white">
+              <tr className="bg-[var(--color-navy)] text-left text-xs text-[var(--color-cream)]">
                 <th className="p-2">Criterio</th>
                 <th className="p-2">Ventilador de piso</th>
                 <th className="p-2">Ventilador de techo</th>
@@ -106,18 +97,18 @@ export default function VentiladorPisoVsTechoPage() {
             </thead>
             <tbody>
               {COMPARACION.map((fila) => (
-                <tr key={fila.criterio} className="border-b border-slate-100">
-                  <td className="p-2 font-medium text-slate-800">{fila.criterio}</td>
-                  <td className="p-2 text-slate-600">{fila.piso}</td>
-                  <td className="p-2 text-slate-600">{fila.techo}</td>
+                <tr key={fila.criterio} className="border-b border-[var(--color-line)]">
+                  <td className="p-2 font-medium text-[var(--color-navy)]">{fila.criterio}</td>
+                  <td className="p-2 text-[var(--color-ink-soft)]">{fila.piso}</td>
+                  <td className="p-2 text-[var(--color-ink-soft)]">{fila.techo}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
 
-        <h2 className="mt-10 font-heading text-xl font-bold text-white">¿Cuál me conviene?</h2>
-        <p className="mt-2 text-slate-300">
+        <h2 className="mt-10 font-heading text-xl font-medium text-[var(--color-navy)]">¿Cuál me conviene?</h2>
+        <p className="mt-2 text-[var(--color-ink-soft)]">
           Si tu necesidad es temporal —una boda, una feria, un evento de una noche— te conviene
           rentar el ventilador de piso: no tiene sentido comprar algo que usarás una sola vez. Si
           necesitas ventilación todos los días en un mismo lugar —un taller, una bodega, una nave
@@ -126,21 +117,21 @@ export default function VentiladorPisoVsTechoPage() {
           moviéndolo ni almacenándolo.
         </p>
 
-        <div className="mt-10 rounded-lg border border-white/10 bg-white/5 p-5 backdrop-blur">
-          <p className="text-slate-300">
+        <div className="mt-10 rounded-lg border border-[var(--color-line)] bg-[var(--color-cream-deep)] p-5">
+          <p className="text-[var(--color-ink-soft)]">
             Cotiza el modelo que necesites por WhatsApp — tenemos cobertura en {listaCiudades()} (
             {sucursales.length} sucursales).
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link
               href="/productos/ventilador-de-piso"
-              className="inline-flex items-center rounded-md bg-[var(--color-teal)] px-5 py-2.5 text-sm font-semibold text-[var(--color-navy)] transition hover:bg-[var(--color-teal-dark)]"
+              className="inline-flex items-center rounded-md border border-[var(--color-navy)] bg-[var(--color-navy)] px-5 py-2.5 text-sm font-semibold text-[var(--color-cream)] transition hover:bg-transparent hover:text-[var(--color-navy)]"
             >
               Ver ventilador de piso
             </Link>
             <Link
               href="/productos/ventilador-de-techo-industrial"
-              className="inline-flex items-center rounded-md border border-white/20 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/40 hover:bg-white/10"
+              className="inline-flex items-center rounded-md border border-[var(--color-line)] px-5 py-2.5 text-sm font-semibold text-[var(--color-navy)] transition hover:border-[var(--color-navy)]"
             >
               Ver ventilador de techo
             </Link>

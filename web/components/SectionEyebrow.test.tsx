@@ -8,13 +8,13 @@ describe("SectionEyebrow", () => {
     expect(screen.getByText("Sobre nosotros")).toBeInTheDocument();
   });
 
-  it("usa colores de texto oscuro sobre fondo claro por defecto", () => {
+  it("usa navy sobre hueso por defecto (todo el sitio quedó en fondo claro)", () => {
     render(<SectionEyebrow>Catálogo</SectionEyebrow>);
-    expect(screen.getByText("Catálogo").className).toContain("text-[var(--color-teal-dark)]");
+    expect(screen.getByText("Catálogo").className).toContain("text-[var(--color-navy)]");
   });
 
-  it("usa colores de texto claro sobre fondo oscuro con variant='dark'", () => {
+  it("variant='dark' usa la misma paleta navy sobre hueso (ya no hay secciones oscuras)", () => {
     render(<SectionEyebrow variant="dark">Sobre nosotros</SectionEyebrow>);
-    expect(screen.getByText("Sobre nosotros").className).toContain("text-[var(--color-teal)]");
+    expect(screen.getByText("Sobre nosotros").className).toContain("text-[var(--color-navy)]");
   });
 });

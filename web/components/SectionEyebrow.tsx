@@ -3,10 +3,13 @@ interface SectionEyebrowProps {
   variant?: "light" | "dark";
 }
 
+// Todo el sitio quedó sobre fondo hueso (dirección premium aprobada), así
+// que ambas variantes usan la misma paleta navy-sobre-hueso — se mantiene
+// la prop "light"/"dark" para no tener que tocar cada sección que ya la
+// pasa, aunque ya no haya secciones con fondo oscuro de verdad.
 const ESTILOS = {
-  light:
-    "border-[var(--color-teal)]/30 bg-[var(--color-teal)]/10 text-[var(--color-teal-dark)]",
-  dark: "border-white/15 bg-white/5 text-[var(--color-teal)] backdrop-blur",
+  light: "border-[var(--color-line)] bg-[var(--color-cream-deep)] text-[var(--color-navy)]",
+  dark: "border-[var(--color-line)] bg-[var(--color-cream-deep)] text-[var(--color-navy)]",
 };
 
 export default function SectionEyebrow({ children, variant = "light" }: SectionEyebrowProps) {
