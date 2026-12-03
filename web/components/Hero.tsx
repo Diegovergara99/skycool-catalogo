@@ -21,7 +21,8 @@ export default function Hero() {
 
           <p className="mt-5 max-w-md text-[var(--color-ink-soft)]">
             Renta de ventiladores industriales en Guadalajara para bodas, eventos, bodegas, naves
-            y talleres. Entrega, instalación y recolección incluidas, desde $950 + IVA.
+            y talleres, desde $950 + IVA con entrega e instalación incluidas — o cómpralos para
+            uso permanente, con garantía de 3 años.
           </p>
 
           <p className="mt-3 max-w-md text-[var(--color-ink-soft)]">

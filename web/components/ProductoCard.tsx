@@ -72,7 +72,7 @@ export default function ProductoCard({ producto, onAgregar }: ProductoCardProps)
       onMouseLeave={enderezar}
       className="tarjeta-3d group relative flex flex-1 flex-col overflow-hidden rounded-xl border border-[var(--color-line)] bg-[var(--color-cream-deep)]"
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--color-cream)]">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
         <Image
           src={producto.imagen}
           alt={producto.nombre}

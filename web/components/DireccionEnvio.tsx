@@ -82,7 +82,11 @@ export default function DireccionEnvio({
           cotizar y programar tu envío.
         </p>
 
-        {error && <p className="mt-3 rounded-md bg-red-50 p-3 text-sm text-red-600">{error}</p>}
+        {error && (
+          <p role="alert" className="mt-3 rounded-md bg-red-50 p-3 text-sm text-red-600">
+            {error}
+          </p>
+        )}
 
         <form onSubmit={enviarForm} className="mt-4 space-y-3">
           <label className="block text-sm font-medium text-[var(--color-navy)]">

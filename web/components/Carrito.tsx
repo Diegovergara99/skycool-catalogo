@@ -137,7 +137,9 @@ export default function Carrito() {
           </p>
 
           {error && !direccionAbierta && (
-            <p className="mt-3 rounded-md bg-red-50 p-3 text-sm text-red-600">{error}</p>
+            <p role="alert" className="mt-3 rounded-md bg-red-50 p-3 text-sm text-red-600">
+              {error}
+            </p>
           )}
 
           {!carritoVacio && (

@@ -61,7 +61,10 @@ export default function Catalogo() {
           Catálogo
         </h2>
         <p className="mt-2 text-[var(--color-ink-soft)]">
-          Equipo de ventilación en renta y venta para tu evento o negocio.
+          Equipo de ventilación en renta y venta para tu evento o negocio.{" "}
+          <a href="/blog/cuantos-ventiladores-necesito" className="font-medium text-[var(--color-navy)] underline">
+            ¿No sabes cuántos necesitas? Lee nuestra guía →
+          </a>
         </p>
 
         <div className="mt-6 flex flex-wrap gap-2">
